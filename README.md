@@ -20,11 +20,11 @@ _Coding and gaming stats._
 <!--START_SECTION:waka-->
 
 ```txt
-Other                     10 hrs 47 mins       
+Other                     10 hrs 41 mins       
 Markdown                   5 hrs 16 mins       
-Python                      1 hr 34 mins       
-MDX                          1 hr 6 mins       
+Python                           54 mins       
 Dart                             32 mins       
+HTML                             31 mins       
 ```
 
 <!--END_SECTION:waka-->
