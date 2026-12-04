@@ -20,8 +20,8 @@ _Coding and gaming stats._
 <!--START_SECTION:waka-->
 
 ```txt
-Other                      4 hrs 35 mins       
-Markdown                   3 hrs 54 mins       
+Markdown                         46 mins       
+Other                             3 mins       
 Kotlin                            0 secs       
 ```
 
