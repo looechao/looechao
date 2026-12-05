@@ -20,9 +20,7 @@ _Coding and gaming stats._
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown                         46 mins       
-Other                             3 mins       
-Kotlin                            0 secs       
+Markdown                          5 mins       
 ```
 
 <!--END_SECTION:waka-->
