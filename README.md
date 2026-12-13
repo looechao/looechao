@@ -21,7 +21,7 @@ _Coding and gaming stats._
 
 ```txt
 Other                       1 hr 29 mins       
-Markdown                    1 hr 21 mins       
+Markdown                    1 hr 17 mins       
 XML                               9 mins       
 Python                            9 mins       
 CSV                                1 min       
@@ -34,7 +34,7 @@ CSV                                1 min
 
 <!-- steam-box start -->
 ```text
-Counter-Strike 2           2274 hrs 12 mins       
+Counter-Strike 2           2275 hrs 01 mins       
 Wallpaper Engine            346 hrs 49 mins       
 Grand Theft Auto V Enhanced 109 hrs 20 mins       
 Persona 5 Royal              69 hrs 04 mins       
