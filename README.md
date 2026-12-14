@@ -20,8 +20,8 @@ _Coding and gaming stats._
 <!--START_SECTION:waka-->
 
 ```txt
-Other                       1 hr 29 mins       
-Markdown                    1 hr 17 mins       
+Markdown                    1 hr 15 mins       
+Other                            46 mins       
 XML                               9 mins       
 Python                            9 mins       
 CSV                                1 min       
