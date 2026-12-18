@@ -21,10 +21,10 @@ _Coding and gaming stats._
 
 ```txt
 Other                      8 hrs 37 mins       
-Markdown                   5 hrs 15 mins       
-YAML                             15 mins       
+Markdown                    2 hrs 4 mins       
 JavaScript                       11 mins       
 HTML                             10 mins       
+Python                            3 mins       
 ```
 
 <!--END_SECTION:waka-->
