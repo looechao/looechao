@@ -20,8 +20,7 @@ _Coding and gaming stats._
 <!--START_SECTION:waka-->
 
 ```txt
-Other                      3 hrs 18 mins       
-Markdown                         15 mins       
+Other                       1 hr 13 mins       
 ```
 
 <!--END_SECTION:waka-->
@@ -31,7 +30,7 @@ Markdown                         15 mins
 
 <!-- steam-box start -->
 ```text
-Counter-Strike 2           2289 hrs 13 mins       
+Counter-Strike 2           2290 hrs 54 mins       
 Wallpaper Engine            346 hrs 49 mins       
 Grand Theft Auto V Enhanced 109 hrs 20 mins       
 Persona 5 Royal              69 hrs 04 mins       
