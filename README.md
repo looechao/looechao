@@ -30,10 +30,10 @@ No activity tracked
 
 <!-- steam-box start -->
 ```text
-Counter-Strike 2           2291 hrs 09 mins       
+Counter-Strike 2           2294 hrs 56 mins       
 Wallpaper Engine            346 hrs 49 mins       
 Grand Theft Auto V Enhanced 109 hrs 20 mins       
-Project Zomboid              69 hrs 42 mins       
+Project Zomboid              71 hrs 50 mins       
 Persona 5 Royal              69 hrs 04 mins       
 ```
 <!-- steam-box end -->
